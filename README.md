@@ -69,8 +69,8 @@ The interactive Power BI dashboard includes:
 This project demonstrates how data analytics and visualization tools can uncover performance gaps within healthcare systems. The insights generated can assist stakeholders in making informed, data-driven decisions to improve patient satisfaction outcomes.
 
 
-## 📁 Project Files
+##  Project Files
 
-- `analysis.sql` – SQL queries used for data transformation
-- `Hospital_Satisfaction_Dashboard.pbix` – Power BI dashboard file
-- `README.md` – Project documentation
+ `analysis.sql` – SQL queries used for data transformation
+ `Hospital_Satisfaction_Dashboard.pbix` – Power BI dashboard file
+ `README.md` – Project documentation
